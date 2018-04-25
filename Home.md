@@ -43,7 +43,7 @@ areustle/fermibottle
 ```
 
 ### Run the image to create a container (Windows)
-Depending on the version of Windows you are running, you will need to install either Docker for Windows (Windows 10 Pro or Enterprise) or Docker Toolkit (everything else).  Here are [Instructions for installing Docker on Windows] that covers both options.
+Depending on the version of Windows you are running, you will need to install either Docker for Windows (Windows 10 Pro or Enterprise) or Docker Toolkit (everything else).  Here are [[Instructions for installing Docker on Windows]] that covers both options.
 
 Install Xming (https://sourceforge.net/projects/xming/).  Be sure to install the XLaunch application and select the "Associate XLaunch with the .xlaunch file extension" option during installation.
 
