@@ -3,19 +3,21 @@ The version of Docker you need depends on the version of Windows you are running
 ## Windows 10 Pro or Server
 If you are running Windows 10 Pro or Windows Server (unlikely) then you can use the current [Docker for Windows Community Edition](https://store.docker.com/editions/community/docker-ce-desktop-windows) which is the recommended version if possible.  Follow the link above to download Docker and install it.  Note that this version of Docker requires activation of the Hyper-V hypervisor and doing so disables the ability to run Virtual Box or VMWare. 
 
-***(Note to self: add example error to watch for)***
+If you see the following error, you don't have a compatible version of Windows.
+```
+Installation failed: one pre-requisite is not fullfilled
 
+Docker for Windows requires Windows 10 Pro or Enterprise version 14393, or Windows server 2016 RTM to run.
+```
 ## All other Windows versions
 If you are running a Home version of Windows 10 or older versions of Windows, then the current Docker for Windows will not run on your system and you will need to run [Docker Toolkit](https://docs.docker.com/toolbox/overview/) instead.  You can find [installation instructions for Docker Toolkit](https://docs.docker.com/toolbox/toolbox_install_windows/) on the Docker Wiki.
+
+This installation process also installs VirtualBox which is needed to run the Fermi Software Docker container.  If you already have Virtual Box installed, you should be able to uncheck that box on the appropriate dialog box.  Otherwise, be sure that it is installed.  Otherwise follow the instructions at the link above and accept the defaults and you should be good to go.
 
 ## Installing an XWindows server
 In addition to installing Docker, you'll need an XWindows server installed as well.  We have tested the Xming XWindows server and found it to work just fine.  
 
 To install Xming, download the installer from the [software homepage](https://sourceforge.net/projects/xming/). When you run the installer, be sure to install the XLaunch application and select the "Associate XLaunch with the .xlaunch file extension" option during installation.
-
-This installation process also installs VirtualBox which is needed to run the Fermi Software Docker container.  If you already have Virtual Box installed, you should be able to uncheck that box on the appropriate dialog box (***Note: verify that this is true.***).  Otherwise, be sure that it is installed.
-
-***(Note to self: double check installation process for any other suggestions)***
 
 ### Starting the Xserver
 To start the Xserver for the first time, run XLaunch and make the following selections on the various dialog boxes:
@@ -30,29 +32,30 @@ This will depend slightly on the version of Docker you are using.  Follow the in
 
 ### Start Docker (if it's not already running)
 * **Docker for Windows**: Click on the "Docker for Windows" entry in the start menu.
-* **Docker Toolkit**:  ***???***
+* **Docker Toolkit**:  Nothing needed here.  Docker will be started when you launch the terminal in the next step.
 
 ### Open a command shell
 * **Docker for Windows**: You can open either a PowerShell or command prompt window.
-* **Docker Toolkit**:  In this version you need to use the shell window provided by Docker that has been pre-configured to work properly.  Click on the ***???*** entry under the Docker menu in the start menu.
+* **Docker Toolkit**:  In this version you need to use the shell window provided by Docker that has been pre-configured to work properly.  Click on the "Docker Quickstart Terminal" entry under the Docker menu in the start menu (or the desktop icon if you had that created).
 
 ### Gather a couple more pieces of information
 We're almost there.  You just need a little bit more information. For the docker container to connect to the Xserver, it needs to know your computer's IP address.  Then we'll set a variable to hold that information.  We also need to decide where we're going to store the data we're working with on the local drive and set up that path.
 
 #### XServer data
-On the command line:
-1. Run `ipconfig /all` and find the IP address for your primary network connection.  Note this down somewhere.
+On the command line (in the Powershell, command prompt, or Docker Terminal):
+1. Run `ipconfig` and find the IP address for your primary network connection.  Note this down somewhere.
 2. Select an existing directory to store your data and note the path (e.g. d:/data/FERMI)
 3. Run `set-variable -name DISPLAY -value <ip address>:0.0`
 
 #### Getting the data path
 Pick a directory on your computer where you would like to have the data you are working with stored.  The docker container is designed to share this directory with the host operating system.  You can pick any directory you like on your Windows computer but it will located at /data in the container making it easy to access.  We need to note down the path to this directory for use when launching the container.  The format will depend on the version of docker you are using.
-* **Docker for Windows**:  This is uses the simple Windows path directly. For example, if you have a directory on your C: drive called "FermiSummerSchool" that you want to store data in, the path would simply be C:/FermiSummerSchool.  We strongly recommend you have a path with no spaces in it for simplicity.
+* **Docker for Windows**:  This is uses the simple Windows path directly. For example, if you have a directory on your C: drive called "FermiSummerSchool" that you want to store data in, the path would simply be C:/FermiSummerSchool.  
 * **Docker Toolkit**:  This uses a slightly modified version of the path.  If you were using the same FermiSummerSchool directory as above the path would be written out as //c/FermiSummerSchool instead.
+
+We strongly recommend you have a path with no spaces in it for simplicity.  However if you do have spaces in your path, it should would just fine since the path will be enclosed with single quotes when you use it in the command to launch the container.
 
 Note down the path in whichever format is needed for your version of Docker.  We'll be using it in the next step.
 
-***(Note to self:  Check out how to handle paths with spaces.)***
 
 ### Starting the Docker container itself
 Okay.  Now we're ready to go.  You start the docker container by running:
