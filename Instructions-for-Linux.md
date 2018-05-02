@@ -43,5 +43,6 @@ Attach to a running container (get into the shell) with `docker attach CONTAINER
 
 #### Jupyter Notebooks
 
-Run a jupyter notebook from within the container with 
-`jupyter notebook --ip 0.0.0.0 --no-browser`
+Run a jupyter notebook from within the container with `notebook`
+That command is an alias provided for you. It is equivalent to
+`jupyter notebook --ip 0.0.0.0 --no-browser`.
