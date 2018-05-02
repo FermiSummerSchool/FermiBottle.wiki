@@ -3,8 +3,11 @@
 If you are running a popular distribution of linux such as Ubuntu, Debian, Fedora, or CentOS please refer to your distributions page here:
 
 [ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
+
 [debian](https://docs.docker.com/install/linux/docker-ce/debian/)
+
 [centos](https://docs.docker.com/install/linux/docker-ce/centos/)
+
 [fedora](https://docs.docker.com/install/linux/docker-ce/fedora/)
 
 Otherwise, check your system's package manager or help documents.
