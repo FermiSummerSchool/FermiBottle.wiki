@@ -1,4 +1,26 @@
-a
+### Acquire the Docker Image
+
+##### Using DockerHub
+
+`docker pull areustle/fermibottle`
+
+##### Using local tarball
+
+`unzip fermibottle.tar.zip && docker load < fermibottle.tar`
+
+### Run the image to create a container (Linux)
+
+```
+docker run -it \
+-e HOST_USER_ID=`id -u $USER` \
+-e DISPLAY=$DISPLAY \
+-v /tmp/.X11-unix:/tmp/.X11-unix \
+-v `pwd`:/data \
+-p 8888:8888 \
+areustle/fermibottle
+```
+
+
 ## Usage instructions
 
 Exit and shutdown an existing container with `exit` in the container's shell
