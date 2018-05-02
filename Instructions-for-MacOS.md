@@ -8,17 +8,27 @@
 
 `unzip fermibottle.tar.zip && docker load < fermibottle.tar`
 
-### Run the image to create a container (Linux)
+
+
+### Run the image to create a container (MacOS)
+
+This requires XQuartz to be installed and the "Allow Connections from Network Clients" option to be selected in 
+XQuartz > Preferences > Security. 
+
+Quit XQuartz after setting this option.
+
+On the command line run:
 
 ```
+xhost + 127.0.0.1 && \
 docker run -it \
 -e HOST_USER_ID=`id -u $USER` \
--e DISPLAY=$DISPLAY \
--v /tmp/.X11-unix:/tmp/.X11-unix \
+-e DISPLAY=docker.for.mac.localhost:0 \
 -v `pwd`:/data \
 -p 8888:8888 \
 areustle/fermibottle
 ```
+
 
 
 ## Usage instructions
