@@ -1,7 +1,7 @@
 
 ## Build instructions
 
-`cd FermiBottle && docker image build -t fermibottle .`
+`cd FermiBottle/src && docker image build -t fssc/fermibottle .`
 
 ## Sharing instructions
 
@@ -12,9 +12,7 @@
 
 ### Upload to dockerhub 
 
- 1. Find the hash of your image `docker images`
- 1. Tag the image `docker tag IMAGE_HASH areustle/fermibottle:TAGNAME`
- 1. Push to dockerhub `docker push areustle/fermibottle`
+ 1. Push to dockerhub `docker push fssc/fermibottle`
 
 
 ## Developers notes
