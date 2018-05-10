@@ -9,51 +9,9 @@ In 2018 the Fermi Summer School will be distributing a Docker container pre-load
 
 To get set up and running you will need to first install Docker, then install the FermiBottle container. Documentation has been prepared for each of the 3 main operating systems we will support. Of them we recommend you use one of the Unix based systems (Mac OS, or Linux) as they have the fewest gotchas.
 
-
-
-### Acquire the Docker Image
-
-##### Using DockerHub
-
-`docker pull areustle/fermibottle`
-
-##### Using local tarball
-
-`unzip fermibottle.tar.zip && docker load < fermibottle.tar`
-
-### Run the image to create a container (Linux)
-
-```
-docker run -it \
--e HOST_USER_ID=`id -u $USER` \
--e DISPLAY=$DISPLAY \
--v /tmp/.X11-unix:/tmp/.X11-unix \
--v `pwd`:/data \
--p 8888:8888 \
-areustle/fermibottle
-```
-
-### Run the image to create a container (MacOS)
-This requires XQuartz to be installed and the "Allow Connections from Network Clients" option to be selected in 
-XQuartz > Preferences > Security. 
-
-Quit XQuartz after setting this option.
-
-On the command line run:
-
-```
-xhost + 127.0.0.1 && \
-docker run -it \
--e HOST_USER_ID=`id -u $USER` \
--e DISPLAY=docker.for.mac.localhost:0 \
--v `pwd`:/data \
--p 8888:8888 \
-areustle/fermibottle
-```
-
-### Run the image to create a container (Windows)
-For instructions on running on Windows, see the [Instructions for installing Docker on Windows](https://github.com/FermiSummerSchool/FermiBottle/wiki/Instructions-for-installing-Docker-on-Windows) wikipage 
-
+[Linux](https://github.com/FermiSummerSchool/FermiBottle/wiki/Instructions-for-Linux)
+[Mac OS](https://github.com/FermiSummerSchool/FermiBottle/wiki/Instructions-for-MacOS)
+[Windows](https://github.com/FermiSummerSchool/FermiBottle/wiki/Instructions-for-installing-Docker-on-Windows)
 
 ## Usage instructions
 
