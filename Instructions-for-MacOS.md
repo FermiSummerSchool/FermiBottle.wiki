@@ -1,3 +1,11 @@
+# Mac OS
+
+## Acquire Docker
+
+The Docker Community Edition (CE) installer is an open source program provided for the docker community.
+Docker provides installation instructions [Here](https://docs.docker.com/docker-for-mac/install/)
+
+
 ### Acquire the Docker Image
 
 ##### Using DockerHub
