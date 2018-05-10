@@ -15,7 +15,7 @@ To get set up and running you will need to first install Docker, then install th
 
 ## Usage instructions
 
-FermiBottle is a Docker Image. Images are used as the foundation from which Docker builds Containers. The image is the Base, and you will do all of your work in a new Container, based on that image. It is possible to build multiple containers from the same image, and possible to exit a container, then start it back up again from where you left off later on. 
+FermiBottle is a Docker _Image_. From this image, Docker builds a _Container_. The image is the base, and you will do all of your work in a new container, based on that image. It is possible to build multiple containers from the same image, and possible to exit a container, then start it back up again from where you left off later on. 
 
 Exit and shutdown an existing container with `exit` in the container's shell
 
