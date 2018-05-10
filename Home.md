@@ -1,6 +1,15 @@
 # FermiBottle documentation
+Welcome to the FermiBottle Wiki, home for documentation in support of the Fermi Summer School containerized analysis environment.
+
+## Getting Started
+
+In 2018 the Fermi Summer School will be distributing a Docker container pre-loaded with many of the necessary tools you will require to do Fermi Analysis. This Docker container is called FermiBottle and includes the Fermi ScienceTools, the Heasarc Ftools, Python 2.7 and associated libraries along with a host of other programs.
 
 ## Install instructions
+
+To get set up and running you will need to first install Docker, then install the FermiBottle container. Documentation has been prepared for each of the 3 main operating systems we will support. Of them we recommend you use one of the Unix based systems (Mac OS, or Linux) as they have the fewest gotchas.
+
+
 
 ### Acquire the Docker Image
 
@@ -60,44 +69,3 @@ Attach to a running container (get into the shell) with `docker attach CONTAINER
 
 Run a jupyter notebook from within the container with 
 `jupyter notebook --ip 0.0.0.0 --no-browser`
-
-## Build instructions
-
-`cd FermiBottle && docker image build -t fermibottle .`
-
-## Sharing instructions
-
-### Create a local tarball
-
- 1. Save a built image `docker save fermibottle -o fermibottle.tar`
- 1. Compress it with zip, to be nice to windows: `zip fermibottle.tar`
-
-### Upload to dockerhub 
-
- 1. Find the hash of your image `docker images`
- 1. Tag the image `docker tag IMAGE_HASH areustle/fermibottle:TAGNAME`
- 1. Push to dockerhub `docker push areustle/fermibottle`
-
-
-## Developers notes
-
-Mostly this container was adapted from the conda-forge linux-anvil container
-https://github.com/conda-forge/docker-images
-
-I hope the Dockerfile is self-documenting with its comments, but here's a
-summary.
-
-FermiBottle is built in a Centos 6 container, with the stage name 'builder'.
-The Yum package manager is used to update the build toolchain. Next scripts are
-called to install ftools, anaconda, fermitools, tempo(s) etc. This builder
-container has outlived its usefulness, so a newer, younger container is 
-spun up and the binaries from builder are copied into it. The entrypoint script 
-is copied and set as the docker entrypoint after being passed through tini, the
-tini-est init process. A volume point is mounted to '/data' and a default
-command is set to launch a bash shell.
-
-Entrypoint will create the fermi user, set permissions and make symbolic
-links for the build products. It will pass input prompts through 'gosu' to
-provide a colorful, functional terminal experience for the fermi user that will 
-properly handle keyboard interrupts and kernal signals.
-
