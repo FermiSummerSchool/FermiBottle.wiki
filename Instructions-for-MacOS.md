@@ -6,19 +6,18 @@ The Docker Community Edition (CE) installer is an open source program provided f
 Docker provides installation instructions [Here](https://docs.docker.com/docker-for-mac/install/)
 
 
-### Acquire the Docker Image
+## Acquire the Docker Image
 
-##### Using DockerHub
+### Using DockerHub
 
-`docker pull areustle/fermibottle`
+`docker pull fssc/fermibottle`
 
-##### Using local tarball
+### Using local tarball
 
 `unzip fermibottle.tar.zip && docker load < fermibottle.tar`
 
 
-
-### Create a container from the FermiBottle image (MacOS)
+## Create a container from the FermiBottle image (MacOS)
 
 1. This requires XQuartz to be installed and the _"Allow Connections from Network Clients"_ option to be selected in XQuartz > Preferences > Security. This menu is accessed from the
 1. **Quit XQuartz after setting this option.**
@@ -42,7 +41,7 @@ fssc/fermibottle
 If you were successful, we recommend you try not to make duplicate containers by running `docker create` again. It can be frustrating if you lose track of which one all of your work was done in if it wasn't saved to the shared directory.
 
 
-#### Jupyter Notebooks
+## Jupyter Notebooks
 
 Run a jupyter notebook from within the container with `notebook`
 That command is an alias provided for you. It is equivalent to
