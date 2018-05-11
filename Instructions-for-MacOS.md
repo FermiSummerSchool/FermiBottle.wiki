@@ -6,7 +6,7 @@ The Docker Community Edition (CE) installer is an open source program provided f
 Docker provides installation instructions [Here](https://docs.docker.com/docker-for-mac/install/)
 
 
-## Acquire the Docker Image
+## Acquire the FermiBottle Image
 
 ### Using DockerHub
 
