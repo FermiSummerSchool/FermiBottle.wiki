@@ -31,6 +31,7 @@ docker create -it \
 -v "`pwd`":/data \
 -p 8888:8888 \
 fssc/fermibottle
+```
 
 ## Using the container
 
