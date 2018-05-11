@@ -21,4 +21,13 @@ Once you have successfully installed docker and FermiBottle, you'll want to star
 
 [Usage Instructions](https://github.com/FermiSummerSchool/FermiBottle/wiki/Using-the-Fermibottle-container)
 
+## Troubleshooting
 
+Accumulate problems and solutions here
+[Troubleshooting](https://github.com/FermiSummerSchool/FermiBottle/wiki/Troubleshooting)
+
+## Developer and Instructor Notes.
+
+These notes describe how the FermiBottle container was built and how to make changes to it intelligently.
+
+[Developer Notes](https://github.com/FermiSummerSchool/FermiBottle/wiki/Developer-Notes)
