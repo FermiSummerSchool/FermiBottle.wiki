@@ -32,7 +32,10 @@ docker create -it \
 -p 8888:8888 \
 fssc/fermibottle
 ```
-1. A long string of numbers and letters should be printed to your screen. This is your _CONTAINER ID_. You can use this directory. Also you can use the container name docker assigned. Look it up with `docker ps -a`
+
+## Using the container.
+
+1. A long string of numbers and letters should be printed to your screen from the `create` command. This is your _CONTAINER ID_. You can use this directory. Also you can use the container name docker assigned. Look it up with `docker ps -a`
 1. Start and enter the container with `docker start CONTAINER_ID_OR_NAME && docker attach CONTAINER_ID_OR_NAME`. Be sure to replace CONTAINER_ID_OR_NAME with your container's ID or its Name.
 1. Welcome to FermiBottle! You can exit the container and shut it down by typing `exit` into the container's terminal. Or you can leave the container running in the background with `Ctrl-p + Ctrl-q`.
 1. If you shut down a container, return to it with `docker start CONTAINER_ID_OR_NAME && docker attach CONTAINER_ID_OR_NAME`.
