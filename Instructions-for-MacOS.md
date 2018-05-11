@@ -33,7 +33,7 @@ docker create -it \
 fssc/fermibottle
 ```
 
-## Using the container.
+## Using the container
 
 1. A long string of numbers and letters should be printed to your screen from the `create` command. This is your _CONTAINER ID_. You can use this directory. Also you can use the container name docker assigned. Look it up with `docker ps -a`
 1. Start and enter the container with `docker start CONTAINER_ID_OR_NAME && docker attach CONTAINER_ID_OR_NAME`. Be sure to replace CONTAINER_ID_OR_NAME with your container's ID or its Name.
