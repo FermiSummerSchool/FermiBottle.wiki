@@ -1,7 +1,8 @@
 
 ## Build instructions
 
-`cd FermiBottle/src && docker image build -t fssc/fermibottle .`
+ * `cd FermiBottle/docker`
+ * `docker image build -t fssc/fermibottle .`
 
 ## Sharing instructions
 
