@@ -18,36 +18,29 @@ Docker provides installation instructions [Here](https://docs.docker.com/docker-
 
 
 
-### Run the image to create a container (MacOS)
+### Create a container from the FermiBottle image (MacOS)
 
-This requires XQuartz to be installed and the "Allow Connections from Network Clients" option to be selected in 
-XQuartz > Preferences > Security. 
-
-Quit XQuartz after setting this option.
-
-On the command line run:
-
+1. This requires XQuartz to be installed and the _"Allow Connections from Network Clients"_ option to be selected in XQuartz > Preferences > Security. This menu is accessed from the
+1. **Quit XQuartz after setting this option.**
+1. Open a terminal and navigate to your desired working directory. This directory will be shared with the container so you can save work onto your local machine. `cd my/awesome/shared/directory`
+1. Create a new FermiBottle container:
 ```
 xhost + 127.0.0.1 && \
-docker run -it \
+docker create -it \
 -e HOST_USER_ID=`id -u $USER` \
 -e DISPLAY=docker.for.mac.localhost:0 \
--v `pwd`:/data \
+-v "`pwd`":/data \
 -p 8888:8888 \
-areustle/fermibottle
+fssc/fermibottle
 ```
+1. A long string of numbers and letters should be printed to your screen. This is your _CONTAINER ID_. You can use this directory. Also you can use the container name docker assigned. Look it up with `docker ps -a`
+1. Start and enter the container with `docker start CONTAINER_ID_OR_NAME && docker attach CONTAINER_ID_OR_NAME`. Be sure to replace CONTAINER_ID_OR_NAME with your container's ID or its Name.
+1. Welcome to FermiBottle! You can exit the container and shut it down by typing `exit` into the container's terminal. Or you can leave the container running in the background with `Ctrl-p + Ctrl-q`.
+1. If you shut down a container, return to it with `docker start CONTAINER_ID_OR_NAME && docker attach CONTAINER_ID_OR_NAME`.
+1. The directory you shared from your host machine is mounted to `/data`.
 
+If you were successful, we recommend you try not to make duplicate containers by running `docker create` again. It can be frustrating if you lose track of which one all of your work was done in if it wasn't saved to the shared directory.
 
-
-## Usage instructions
-
-Exit and shutdown an existing container with `exit` in the container's shell
-
-Find the CONTAINER_ID of a container with `docker ps -a`
-
-Restart a stopped container in the background with `docker start CONTAINER_ID` or `docker start CONTAINER_NAME`
-
-Attach to a running container (get into the shell) with `docker attach CONTAINER_ID` or `docker attach CONTAINER_NAME`
 
 #### Jupyter Notebooks
 
