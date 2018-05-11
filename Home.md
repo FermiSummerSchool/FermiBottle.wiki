@@ -21,7 +21,7 @@ Exit and stop an existing container with `exit` in the container's shell, or `Ct
 
 Get out of the container, but leave it running with `Ctrl-p + Ctrl-q`.
 
-Find the CONTAINER_ID of a container with `docker ps -a`
+Find the CONTAINER_ID or NAME of a container with `docker ps -a`
 
 Restart a stopped container in the background with `docker start CONTAINER_ID` or `docker start CONTAINER_NAME`
 
