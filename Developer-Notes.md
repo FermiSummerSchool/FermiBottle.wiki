@@ -1,23 +1,3 @@
-
-## Build instructions
-
- * `cd FermiBottle/docker`
- * `docker image build -t fssc/fermibottle .`
-
-## Sharing instructions
-
-### Create a local tarball
-
- 1. Save a built image `docker save fermibottle -o fermibottle.tar`
- 1. Compress it with zip, to be nice to windows: `zip fermibottle.tar`
-
-### Upload to dockerhub 
-
- 1. Push to dockerhub `docker push fssc/fermibottle`
-
-
-## Developers notes
-
 Mostly this container was adapted from the conda-forge linux-anvil container
 https://github.com/conda-forge/docker-images
 
@@ -37,4 +17,21 @@ Entrypoint will create the fermi user, set permissions and make symbolic
 links for the build products. It will pass input prompts through 'gosu' to
 provide a colorful, functional terminal experience for the fermi user that will 
 properly handle keyboard interrupts and kernal signals.
+
+
+## Build instructions
+
+ * `cd FermiBottle/docker`
+ * `docker image build -t fssc/fermibottle .`
+
+## Sharing instructions
+
+### Create a local tarball
+
+ 1. Save a built image `docker save fermibottle -o fermibottle.tar`
+ 1. Compress it with zip, to be nice to windows: `zip fermibottle.tar`
+
+### Upload to dockerhub 
+
+ 1. Push to dockerhub `docker push fssc/fermibottle`
 
