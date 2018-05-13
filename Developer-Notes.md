@@ -5,8 +5,8 @@ I hope the Dockerfile is self-documenting with its comments, but here's a
 summary.
 
 FermiBottle is built in a Centos 6 container, with the stage name 'builder'.
-The Yum package manager is used to update the build toolchain. Next scripts are
-called to install ftools, anaconda, fermitools, tempo(s) etc. This builder
+The Yum package manager is used to update the build toolchain. Next, scripts are
+called to install ftools, ScienceTools, tempo(s) etc. This builder
 container has outlived its usefulness, so a newer, younger container is 
 spun up and the binaries from builder are copied into it. The entrypoint script 
 is copied and set as the docker entrypoint after being passed through tini, the
@@ -14,7 +14,7 @@ tini-est init process. A volume point is mounted to '/data' and a default
 command is set to launch a bash shell.
 
 Entrypoint will create the fermi user, set permissions and make symbolic
-links for the build products. It will pass input prompts through 'gosu' to
+links for the build products. It will pass input prompts through 'pysu' to
 provide a colorful, functional terminal experience for the fermi user that will 
 properly handle keyboard interrupts and kernal signals.
 
