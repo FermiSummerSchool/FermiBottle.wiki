@@ -25,7 +25,7 @@ links for the build products. It will pass input prompts through 'pysu' to
 provide a colorful, functional terminal experience for the fermi user that will 
 properly handle keyboard interrupts and kernal signals. 
 
-### A node on layers
+### A note on layers
 
 Docker images and containers are built out of sets of layers. A layer is like a snapshot of a filesystem or directory structure. When you create a container from an image, docker takes all the layers of that image and merges them into the new container's file system, then adds a new layer on top. The lower layers are read only, and all changes that the user makes goes into the topmost layer. This is how docker maintains encapsulation. When the Dockerfile issues and of the uppercase commands, like `RUN`, a new layer is created for our image. The builder makes a bunch of layers, while the production container copies some of the content out into its own separate set of layers. `Docker push` and `Docker pull` know that if only 1 of the 7 layers in an image has changed, it only needs to pull that one layer. This is the critical component in Docker's smart caching.
 
