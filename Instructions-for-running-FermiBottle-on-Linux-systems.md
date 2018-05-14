@@ -27,7 +27,7 @@ your internet connection after you have installed docker, or you can install it 
 ## Create a container from the FermiBottle image (Linux)
 
 1. Open a terminal and navigate to your desired working directory. This directory will be shared with the container so you can save work onto your local machine. `cd my/awesome/shared/directory`
-1. Create a new FermiBottle container. If you want you can provide your own name by adding a `--name YOUR_NAME` after the `--init ` flag. If not a name will be randomly generated for you:
+1. Create a new FermiBottle container. If you want you can provide your own name by adding a `--name YOUR_NAME` after the `--init ` flag. Otherwise a name will be randomly generated for you:
 ```
 docker create -it --init \
 -e HOST_USER_ID=`id -u $USER` \
