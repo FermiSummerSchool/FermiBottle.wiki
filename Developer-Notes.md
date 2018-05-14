@@ -1,7 +1,7 @@
 Mostly this container was adapted from the conda-forge linux-anvil container
 https://github.com/conda-forge/docker-images
 
-* TL;DR: Make new changes at the bottom of the Dockerfile to keep the result small. *
+**TL;DR: Make new changes at the bottom of the Dockerfile to keep the result small.**
 
 Docker images are built from `Dockerfile`'s. You can find ours, along with support scripts
 in `docker/` after cloning this repository. The Dockerfile is a recipe for building this
