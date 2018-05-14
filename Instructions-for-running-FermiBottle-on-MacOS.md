@@ -37,3 +37,4 @@ The big string of numbers and letters that gets printed out is your _Container I
 
 If you were successful, we recommend you try not to make duplicate containers by running `docker create` again. It can be frustrating if you lose track of which one all of your work was done in if it wasn't saved to the shared directory.
 
+Continue to [Using the FermiBottle container.](https://github.com/FermiSummerSchool/FermiBottle/wiki/Using-the-Fermibottle-container)
