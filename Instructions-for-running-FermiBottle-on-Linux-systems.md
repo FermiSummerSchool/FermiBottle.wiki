@@ -29,7 +29,7 @@ your internet connection after you have installed docker, or you can install it 
 1. Open a terminal and navigate to your desired working directory. This directory will be shared with the container so you can save work onto your local machine. `cd my/awesome/shared/directory`
 1. Create a new FermiBottle container:
 ```
-docker create -it \
+docker create -it --init \
 -e HOST_USER_ID=`id -u $USER` \
 -e DISPLAY=$DISPLAY \
 -v /tmp/.X11-unix:/tmp/.X11-unix \
