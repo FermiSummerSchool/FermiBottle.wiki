@@ -25,7 +25,7 @@ The FermiBottle image is a compressed 3 Gigabyte file, currently hosted on docke
 1. Create a new FermiBottle container by copying this block of code into your command line and running it. If you want you can provide a name for your container by adding a `--name YOUR_NAME` after the `--init ` flag. Otherwise a name will be randomly generated for you :
 ```
 xhost + 127.0.0.1 && \
-docker create -it \
+docker create -it --init \
 -e HOST_USER_ID=`id -u $USER` \
 -e DISPLAY=docker.for.mac.localhost:0 \
 -v "`pwd`":/data \
