@@ -1,15 +1,20 @@
-# Instructions for Linux
-## For popular Distributions
-If you are running a popular distribution of linux such as Ubuntu, Debian, Fedora, or CentOS please refer to your distributions page here:
+
+## Installing Docker
+FermiBottle requires Docker, which happily runs natively on Linux. If you do not already have docker installed you can install it using either your system's package manager, or one of the official docker binaries.
+
+If you are running a popular distribution of Linux such as Ubuntu, Debian, Fedora, or CentOS please refer to your distributions page here:
 
  * [ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
  * [debian](https://docs.docker.com/install/linux/docker-ce/debian/)
  * [centos](https://docs.docker.com/install/linux/docker-ce/centos/)
  * [fedora](https://docs.docker.com/install/linux/docker-ce/fedora/)
 
-Otherwise, check your system's package manager or help documents.
+Otherwise, check your system's package manager or help documentation.
 
 ## Acquire the Docker Image
+
+The FermiBottle image is a 3 Gigabyte file, currently hosted on dockerhub. You can download it directly over
+your internet connection after you have installed docker, or you can install it locally from a tarball provided by the Fermi Science Support Center.
 
 ### Using DockerHub
 
