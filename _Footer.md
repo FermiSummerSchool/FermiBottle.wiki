@@ -1,1 +1,1 @@
-It's a Fermi in a bottle, baby. Gotta `docker run` me the right way.
+I'm a Fermi in a bottle, baby. Gotta `docker run` me the right way.
