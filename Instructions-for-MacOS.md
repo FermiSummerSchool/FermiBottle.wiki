@@ -2,7 +2,7 @@
 
 FermiBottle requires docker, which is available for Mac systems.
 The Docker Community Edition (CE) installer is an open source program provided for the docker community.
-Docker provides installation instructions [Here](https://docs.docker.com/docker-for-mac/install/)
+[Docker provides installation instructions here](https://docs.docker.com/docker-for-mac/install/)
 
 ## Acquire the FermiBottle Image
 
