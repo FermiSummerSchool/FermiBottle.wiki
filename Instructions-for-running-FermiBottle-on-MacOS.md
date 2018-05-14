@@ -22,7 +22,7 @@ The FermiBottle image is a compressed 3 Gigabyte file, currently hosted on docke
 1. This requires XQuartz to be installed and the _"Allow Connections from Network Clients"_ option to be selected in XQuartz > Preferences > Security. This menu is accessed from the
 1. **Quit XQuartz after setting this option.**
 1. Open a terminal and navigate to your desired working directory. This directory will be shared with the container so you can save work onto your local machine. `cd my/awesome/shared/directory`
-1. Create a new FermiBottle container by copying this block of code into your command line and running it. If you want you can provide a name for your container by adding a `--name YOUR_NAME` after the `--init ` flag. Otherwise a name will be randomly generated for you :
+1. Create a new FermiBottle container by copying this block of code into your command line and running it:
 ```
 xhost + 127.0.0.1 && \
 docker create -it --init \
