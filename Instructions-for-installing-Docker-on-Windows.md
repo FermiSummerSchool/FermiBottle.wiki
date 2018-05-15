@@ -27,7 +27,7 @@ To start the Xserver for the first time, run XLaunch and make the following sele
 4. If you want to not have to go through this each time, select "Save Configuration" and name your .xlaunch file. You can then just double click this file to start in the future.
 5. Click "Finish" to start the X11 server.
 
-## Staring the fermibottle Docker container
+## Starting the FermiBottle Docker container
 This will depend slightly on the version of Docker you are using.  Follow the instructions below noting any specific variations for the appropriate version you have installed.
 
 ### Start Docker (if it's not already running)
