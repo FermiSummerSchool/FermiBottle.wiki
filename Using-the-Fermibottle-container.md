@@ -12,3 +12,5 @@
 Run a jupyter notebook from within the container with `notebook`.
 That command is an alias provided for you. It is equivalent to
 `jupyter notebook --ip 0.0.0.0 --no-browser`.
+
+You cannot have more than one jupyter notebook running at a time in FermiBottle by default. Forward more ports during the create step if you want to run more notebooks.
