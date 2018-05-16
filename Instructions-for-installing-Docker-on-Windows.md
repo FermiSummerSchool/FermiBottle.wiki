@@ -73,7 +73,7 @@ You are now ready to start your analysis.
 This should start up the docker container with a command prompt and be ready to go.  If this is your first time running the container, it will need to download it (about 3 GB of data) so it may take a few minutes to get started depending on your network connection.  Be patient and it provides updates as it goes.
 
 #### Create a Bigger VM
-If you get an error saying "no space left on device", this means that for some reason, the VM created by Docker Toolkit (Windows Home only) is not quite big enough to download and extract the FermiBottle image so we need to make a slightly larger one.  Run the following two commands in the Docker Quickstart Terminal:
+If you get an error saying "no space left on device", this means that for some reason, the VM created by Docker is not quite big enough to download and extract the FermiBottle image so we need to make a slightly larger one.  Run the following two commands in the Docker Quickstart Terminal:
 ```
 docker-machine rm default
 docker-machine create -d virtualbox --virtualbox-disk-size "20000" default
