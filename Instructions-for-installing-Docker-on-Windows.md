@@ -56,6 +56,14 @@ We strongly recommend you have a path with no spaces in it for simplicity.  Howe
 
 Note down the path in whichever format is needed for your version of Docker.  We'll be using it in the next step.
 
+### Create a Bigger VM
+Unfortunately, the VM created by Docker Toolkit (Windows Home only) is not quite big enough to download and extract the FermiBottle image so we need to make a slightly larger one.  Run the following two commands in the Docker Quickstart Terminal:
+```
+docker-machine rm default
+docker-machine create -d virtualbox --virtualbox-disk-size "20000" default
+```
+This will make a new default VM that has a 20GB disk.  You only have to do this once as Docker will use this VM each time you launch in the future.  You are now ready to actually start the container
+
 
 ### Starting the Docker container itself
 Okay.  Now we're ready to go.  You start the docker container by running:
