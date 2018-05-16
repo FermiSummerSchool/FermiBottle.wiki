@@ -15,9 +15,9 @@ Otherwise, check your system's package manager or help documentation.
 It seems the docker rpm repository does not yet have binaries for 18.04. Therefore you need to use the community repositories and enable permissions yourself.
 
 1. Install docker `sudo apt install docker.io`
+1. Allow your user account to use docker `sudo usermod -a -G docker $USER`
 1. Start the docker daemon `sudo systemctl start docker`
 1. Make the docker daemon a startup process `sudo systemctl enable docker`
-1. Allow your user account to use docker `sudo usermod -a -G docker $USER`
 1. Reboot.
 
 ## Acquire the Docker Image
