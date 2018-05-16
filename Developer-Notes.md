@@ -39,7 +39,7 @@ If you just append, docker will simply add a new layer to the set that makes up 
 
 ## Build instructions
 
- * `git clone git@github.com:FermiSummerSchool/FermiBottle.git`
+ * `git clone https://github.com/FermiSummerSchool/FermiBottle.git`
  * `cd FermiBottle/docker`
  * `docker image build -t fssc/fermibottle .`
 
