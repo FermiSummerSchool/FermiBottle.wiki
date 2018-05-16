@@ -14,6 +14,8 @@ If you are running a Home version of Windows 10 or older versions of Windows, th
 
 This installation process also installs VirtualBox which is needed to run the Fermi Software Docker container.  If you already have Virtual Box installed, you should be able to uncheck that box on the appropriate dialog box.  Otherwise, be sure that it is installed.  Otherwise follow the instructions at the link above and accept the defaults and you should be good to go.
 
+**Note for users with multiple drives:** If you wish to have Docker store images and data on a different drive than the default C: drive you must change the location of your virtual machine storage in the Hyper-V Manager before installing Docker.  You can do this by opening the Hyper-V Manager application, right clicking the name of your machine, selecting `Hyper-V Setting`', then changing the path location for `Virtual Hard Disks` and `Virtual Machines`. 
+
 ## Installing an XWindows server
 In addition to installing Docker, you'll need an XWindows server installed as well.  We have tested the Xming XWindows server and found it to work just fine.  
 
