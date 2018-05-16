@@ -53,5 +53,6 @@ If you just append, docker will simply add a new layer to the set that makes up 
 
 ### Upload to dockerhub 
 
+ 1. Log in to dockerhub `docker login`
  1. Push to dockerhub `docker push fssc/fermibottle`
 
