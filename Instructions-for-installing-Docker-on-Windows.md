@@ -83,3 +83,8 @@ docker-machine rm default
 docker-machine create -d virtualbox --virtualbox-disk-size "20000" default
 ```
 This will make a new default VM that has a 20GB disk.  You only have to do this once as Docker will use this VM each time you launch in the future.  You are now ready to actually start the container
+
+
+## Using the Contianer
+
+https://github.com/FermiSummerSchool/FermiBottle/wiki/Using-the-Fermibottle-container
