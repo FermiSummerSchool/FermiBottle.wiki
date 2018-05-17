@@ -50,7 +50,9 @@ On the command line (in the Powershell, command prompt, or Docker Terminal):
 3. Run `set-variable -name DISPLAY -value <ip address>:0.0`
 
 #### Getting the data path
-Pick a directory on your computer where you would like to have the data you are working with stored.  The docker container is designed to share this directory with the host operating system.  You can pick any directory you like on your Windows computer but it will located at /data in the container making it easy to access.  We need to note down the path to this directory for use when launching the container.  The format will depend on the version of docker you are using.
+Pick a directory on your computer where you would like to have the data you are working with stored.  The docker container is designed to share this directory with the host operating system.  You can pick any directory you like on your Windows computer but it will located at /data in the container making it easy to access.  If you are using *Docker Toolkit*, you will need to pick (or create) a directory that is under the C:/Users/\<your username\> directory or the container will not be able to properly access it.
+
+We need to note down the path to this directory for use when launching the container.  The format will depend on the version of docker you are using.
 * **Docker for Windows**:  This is uses the simple Windows path directly. For example, if you have a directory on your C: drive called "FermiSummerSchool" that you want to store data in, the path would simply be C:/FermiSummerSchool.  
 * **Docker Toolkit**:  This uses a slightly modified version of the path.  If you were using the same FermiSummerSchool directory as above the path would be written out as //c/FermiSummerSchool instead.
 
