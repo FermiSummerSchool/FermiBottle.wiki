@@ -7,7 +7,7 @@
 1. If you shut down a container, return to it with `docker start CONTAINER_ID_OR_NAME && docker attach CONTAINER_ID_OR_NAME`.
 1. If a container is already running, reattach to a it (get into the command line) with `docker attach CONTAINER_ID_OR_NAME`.
 1. The shared directory is in the container at `/data`.
-1. Launch a second shell in an existing and running container with `docker exec -it CONTAINER_ID_OR_NAME su - fermi`
+1. Launch a second shell with `docker exec -it CONTAINER_ID_OR_NAME su - fermi`. Be sure it's running first!
 
 ## Jupyter Notebooks
 
