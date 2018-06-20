@@ -17,6 +17,8 @@ The shared directory is created for you automatically when you run the `docker c
 
 If you do all of your work in the container from within `/data` that work will automatically be saved and available on the host machine.
 
+While the contents of the shared directory are visible in the container, the path of the shared directory is not. For example, if your the host machine has shared the `/Users/EnricoFermi/work` directory with the container, the contents of `/Users/EnricoFermi/work` will appear in `/data` within the container. But the full path `/Users/EnricoFermi/work` will not exist exist within the container.
+
 ## Jupyter Notebooks
 
 ### Linux & Mac
