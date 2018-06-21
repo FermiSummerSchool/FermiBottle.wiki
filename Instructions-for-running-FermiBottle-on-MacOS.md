@@ -19,7 +19,7 @@ The FermiBottle image is a compressed 3 Gigabyte file, currently hosted on docke
 
 ## Create a container from the FermiBottle image (MacOS)
 
-1. This requires XQuartz to be installed and the _"Allow Connections from Network Clients"_ option to be selected in XQuartz > Preferences > Security. This menu is accessed from the
+1. This requires XQuartz to be installed and the _"Allow Connections from Network Clients"_ option to be selected in XQuartz > Preferences > Security. This is accessed from the drop down menu in the upper left corner of your screen, next to the Apple logo.
 1. **Quit XQuartz after setting this option.**
 1. Open your activity monitor, make sure XQuartz is shut down.
 1. Open XQuartz again and shut it down again for good measure. This time use `CMD-Q`.
