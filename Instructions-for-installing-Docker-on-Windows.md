@@ -87,4 +87,4 @@ This will make a new default VM that has a 20GB disk.  You only have to do this 
 
 ## Using the Contianer
 
-https://github.com/FermiSummerSchool/FermiBottle/wiki/Using-the-Fermibottle-container
+https://github.com/fermi-lat/FermiBottle/wiki/Using-the-Fermibottle-container
